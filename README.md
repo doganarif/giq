@@ -197,3 +197,15 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - [cobra](https://github.com/spf13/cobra) for CLI interface
 - [bubbletea](https://github.com/charmbracelet/bubbletea) for terminal UI
 - [go-openai](https://github.com/sashabaranov/go-openai) for OpenAI integration
+
+<!-- arif-signature:start -->
+
+---
+
+Built by [Arif Dogan](https://arif.sh) - production AI and backend engineer.
+
+I help SaaS teams ship production AI features, fast backends, and reliable developer tools.
+
+[Work with me](https://arif.sh/work) | [Book a 30-min intro](https://calendar.superhuman.com/book/11SzDRA4zo8tuYoehO/A3kIl)
+
+<!-- arif-signature:end -->
